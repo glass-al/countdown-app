@@ -1,0 +1,30 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1056909,
+    "appName": "Countdown",
+    "appType": "app",
+    "version": { "code": 1, "name": "1.0.0" },
+    "vender": "glass-al",
+    "description": "Multiple event countdowns managed on the watch"
+  },
+  "permissions": ["device:os.local_storage"],
+  "runtime": {
+    "apiVersion": { "compatible": "3.0", "target": "3.0", "minVersion": "3.0" }
+  },
+  "targets": {
+    "common": {
+      "module": { "page": { "pages": ["src/pages/main"] } },
+      "platforms": [
+        { "st": "s", "dw": 390 },
+        { "st": "r", "dw": 480 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "ru-RU": { "appName": "Обратный отсчёт" },
+    "en-US": { "appName": "Countdown" }
+  },
+  "defaultLanguage": "ru-RU"
+}
