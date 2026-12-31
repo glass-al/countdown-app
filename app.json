@@ -4,9 +4,13 @@
     "appId": 1056909,
     "appName": "Белый циферблат",
     "appType": "watchface",
-    "version": { "code": 2, "name": "1.1.0" },
+    "version": {
+      "code": 2,
+      "name": "1.1.0"
+    },
     "vender": "glass-al",
-    "description": "Минималистичный русский циферблат для Amazfit Bip 6"
+    "description": "Минималистичный русский циферблат для Amazfit Bip 6",
+    "icon": "icon.png"
   },
   "permissions": [
     "data:os.device.info",
@@ -31,15 +35,26 @@
         }
       },
       "platforms": [
-        { "name": "Pamir", "deviceSource": 9765120 },
-        { "name": "PamirW", "deviceSource": 9765121 },
-        { "name": "PamirW64", "deviceSource": 10158337 }
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
       ],
       "designWidth": 390
     }
   },
   "i18n": {
-    "ru-RU": { "appName": "Белый циферблат" }
+    "ru-RU": {
+      "appName": "Белый циферблат"
+    }
   },
   "defaultLanguage": "ru-RU"
 }
