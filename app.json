@@ -1,30 +1,45 @@
 {
-  "configVersion": "v3",
+  "configVersion": "v2",
   "app": {
     "appId": 1056909,
-    "appName": "Countdown",
-    "appType": "app",
-    "version": { "code": 1, "name": "1.0.0" },
+    "appName": "Белый циферблат",
+    "appType": "watchface",
+    "version": { "code": 2, "name": "1.1.0" },
     "vender": "glass-al",
-    "description": "Multiple event countdowns managed on the watch"
+    "description": "Минималистичный русский циферблат для Amazfit Bip 6"
   },
-  "permissions": ["device:os.local_storage"],
+  "permissions": [
+    "data:os.device.info",
+    "data:user.hd.step"
+  ],
   "runtime": {
-    "apiVersion": { "compatible": "3.0", "target": "3.0", "minVersion": "3.0" }
+    "apiVersion": {
+      "compatible": "2.0.0",
+      "target": "2.0.0",
+      "minVersion": "2.0.0"
+    }
   },
   "targets": {
-    "common": {
-      "module": { "page": { "pages": ["src/pages/main"] } },
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "hightCost": 0
+        }
+      },
       "platforms": [
-        { "st": "s", "dw": 390 },
-        { "st": "r", "dw": 480 }
+        { "name": "Pamir", "deviceSource": 9765120 },
+        { "name": "PamirW", "deviceSource": 9765121 },
+        { "name": "PamirW64", "deviceSource": 10158337 }
       ],
       "designWidth": 390
     }
   },
   "i18n": {
-    "ru-RU": { "appName": "Обратный отсчёт" },
-    "en-US": { "appName": "Countdown" }
+    "ru-RU": { "appName": "Белый циферблат" }
   },
   "defaultLanguage": "ru-RU"
 }
