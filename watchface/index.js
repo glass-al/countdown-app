@@ -7,7 +7,7 @@ const H = 450
 const WHITE = 0xffffff
 const GRAY = 0x999999
 const BLACK = 0x000000
-const WEEKDAYS = ['ВОСКРЕСЕНЬЕ', 'ПОНЕДЕЛЬНИК', 'ВТОРНИК', 'СРЕДА', 'ЧЕТВЕРГ', 'ПЯТНИЦА', 'СУББОТА']
+const WEEKDAYS = ['ПОНЕДЕЛЬНИК', 'ВТОРНИК', 'СРЕДА', 'ЧЕТВЕРГ', 'ПЯТНИЦА', 'СУББОТА', 'ВОСКРЕСЕНЬЕ']
 
 const clock = new Time()
 let battery = null
@@ -60,7 +60,7 @@ function updateTime() {
 
 function updateDate() {
   const day = clock.getDay()
-  const weekday = WEEKDAYS[day >= 0 && day <= 6 ? day : 0]
+  const weekday = WEEKDAYS[day >= 1 && day <= 7 ? day - 1 : 0]
   const dd = String(clock.getDate()).padStart(2, '0')
   const mm = String(clock.getMonth()).padStart(2, '0')
   const yyyy = clock.getFullYear()
