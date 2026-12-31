@@ -1,0 +1,9 @@
+{
+  "name": "countdown-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiple event countdowns for Amazfit Bip 6",
+  "scripts": { "build": "zeus build" },
+  "devDependencies": { "@zeppos/device-types": "^3.0.0" },
+  "dependencies": { "@zeppos/zeus-cli": "^1.7.3" }
+}
