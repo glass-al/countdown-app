@@ -12,6 +12,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install
+      - run: ln -sfn @zeppos/zeus-cli/private-modules/zeppos-app-utils node_modules/zeppos-app-utils
       - run: npm run build
       - uses: actions/upload-artifact@v4
         with:
