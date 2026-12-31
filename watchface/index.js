@@ -11,7 +11,7 @@ const YELLOW = 0xf4d96b
 const BLUE = 0xa9c8ff
 const GREEN = 0x00c85a
 const TEAL = 0x00b8b8
-const WEEKDAYS = ['ВС', 'ПН', 'ВТ', 'СР', 'ЧТ', 'ПТ', 'СБ']
+const WEEKDAYS = ['ПН', 'ВТ', 'СР', 'ЧТ', 'ПТ', 'СБ', 'ВС']
 const MONTHS = ['ЯНВ', 'ФЕВ', 'МАР', 'АПР', 'МАЙ', 'ИЮН', 'ИЮЛ', 'АВГ', 'СЕН', 'ОКТ', 'НОЯ', 'ДЕК']
 
 const clock = new Time()
@@ -67,7 +67,7 @@ function updateTime() {
 
 function updateDate() {
   const dayOfWeek = clock.getDay()
-  const dayName = WEEKDAYS[dayOfWeek >= 0 && dayOfWeek <= 6 ? dayOfWeek : 0]
+  const dayName = WEEKDAYS[dayOfWeek >= 1 && dayOfWeek <= 7 ? dayOfWeek - 1 : 0]
   const monthIndex = clock.getMonth() - 1
   const monthName = MONTHS[monthIndex >= 0 && monthIndex < 12 ? monthIndex : 0]
   if (weekdayText) weekdayText.setProperty(prop.TEXT, dayName)
