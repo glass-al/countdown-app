@@ -5,5 +5,5 @@
   "description": "Amazfit Bip 6 Russian digital watch face",
   "scripts": { "build": "zeus build" },
   "devDependencies": { "@zeppos/device-types": "^3.0.0" },
-  "dependencies": { "@zeppos/zeus-cli": "^1.7.3" }
+  "dependencies": { "@zeppos/zeus-cli": "^1.9.0" }
 }
